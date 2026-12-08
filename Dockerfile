@@ -1,5 +1,3 @@
-Dockerfile
-
 # Stage 1: Build the Vite application
 FROM node:20-alpine AS builder
 WORKDIR /app
